@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { Dialog, DialogPanel } from '@headlessui/react'
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 
@@ -100,11 +100,29 @@ export default function Hero() {
       </header>
 
       <div className="relative isolate overflow-hidden pt-14">
-        <img
-          alt=""
-          src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2830&q=80&blend=fff&sat=-100&exp=15&blend-mode=overlay"
-          className="absolute inset-0 -z-10 size-full object-cover opacity-10"
-        />
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          className="absolute inset-0 -z-10 size-full object-cover opacity-20"
+          style={{ filter: 'grayscale(100%) brightness(0.3)' }}
+        >
+          <source
+            src="https://videos.pexels.com/video-files/5977459/5977459-uhd_3840_2160_25fps.mp4"
+            type="video/mp4"
+          />
+          <source
+            src="https://videos.pexels.com/video-files/5977459/5977459-hd_1920_1080_25fps.mp4"
+            type="video/mp4"
+          />
+          {/* Fallback für Browser ohne Video-Support */}
+          <img
+            alt=""
+            src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2830&q=80&blend=fff&sat=-100&exp=15&blend-mode=overlay"
+            className="absolute inset-0 -z-10 size-full object-cover opacity-10"
+          />
+        </video>
         <div
           aria-hidden="true"
           className="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80"
