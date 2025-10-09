@@ -1,5 +1,6 @@
 import Hero from '@/components/Hero'
 import About from '@/components/About'
+import Blog from '@/components/Blog'
 import CTA from '@/components/CTA'
 
 export default function Home() {
@@ -8,6 +9,7 @@ export default function Home() {
       <Hero />
       <About />
       <CTA />
+      <Blog />
     </div>
   );
 }
