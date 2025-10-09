@@ -87,7 +87,7 @@ export default function Footer() {
             </p>
             <div className="flex gap-x-6">
               {navigation.social.map((item) => (
-                <a key={item.name} href={item.href} className="text-gray-600 hover:text-gray-800">
+                <a key={item.name} href={item.href} className="text-primary-700 hover:text-primary-600">
                   <span className="sr-only">{item.name}</span>
                   <item.icon aria-hidden="true" className="size-6" />
                 </a>
